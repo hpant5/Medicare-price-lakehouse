@@ -54,6 +54,19 @@ flowchart LR
 - [ ] **7. Streaming:** simulated claims through Kafka
 - [ ] **8. Outliers:** flag unusual charges and explain why
 
+See the [project plan](docs/project-plan.md) for the data sources, table design and reasoning.
+
+## Setup
+
+There is no pipeline to run yet. To get the repo and a Python environment ready on Windows (PowerShell):
+
+```powershell
+git clone https://github.com/hpant5/Medicare-price-lakehouse.git
+cd Medicare-price-lakehouse
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+```
+
 ## Results
 
 Added only after they are measured.
